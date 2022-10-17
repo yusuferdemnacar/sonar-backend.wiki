@@ -7,7 +7,7 @@
 ## [🔎 What are the characteristics of good research?](https://github.com/yusuferdemnacar/Social-Network-Analysis-on-Research/wiki/Characteristics-of-Good-Research)
 
 <details>
-<summary>👥 Meeting Notes</summary>
+<summary><h2>👥 Meeting Notes</h2></summary>
 
 * [Meeting #1 - 11.10.2022](https://github.com/yusuferdemnacar/Social-Network-Analysis-on-Research/wiki/Meeting-%231)
 * [Meeting #2 - 18.10.2022](https://github.com/yusuferdemnacar/Social-Network-Analysis-on-Research/wiki/Meeting-%232)
