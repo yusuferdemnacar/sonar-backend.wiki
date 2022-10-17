@@ -4,4 +4,4 @@
 #### External APIs
    * [Candidate Research APIs](https://github.com/yusuferdemnacar/Social-Network-Analysis-on-Research/wiki/Candidate-Research-APIs)
 #### Research
-   * [Characteristics of Good Research?](https://github.com/yusuferdemnacar/Social-Network-Analysis-on-Research/wiki/Characteristics-of-Good-Research) 
+   * [Characteristics of Good Research](https://github.com/yusuferdemnacar/Social-Network-Analysis-on-Research/wiki/Characteristics-of-Good-Research) 
