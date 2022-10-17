@@ -132,6 +132,9 @@ Provides new versioned metadata for 14 million online documents
 
 ### Example Response
 
+<details>
+<summary>JSON Response</summary>
+
 ```json
 {
   "apiMessage": "This JSON was provided by Springer Nature",
@@ -428,6 +431,8 @@ Provides new versioned metadata for 14 million online documents
 }
 ```
 
+</details>
+
 **Springer Nature SciGraph**
 
 SciGraph is the Springer Nature Linked Data platform that collates information from across the research landscape, i.e. the things, documents, people, places, and relations of importance to the science and scholarly domain.
@@ -437,7 +442,8 @@ SciGraph is the Springer Nature Linked Data platform that collates information f
 [https://api.springernature.com/meta/v2/jats?q=doi:10.1007/s11276-008-0131-4&api_key=8473c811d305d9bca6636e62d6d0b1cb](https://api.springernature.com/meta/v2/jats?q=doi:10.1007/s11276-008-0131-4&api_key=8473c811d305d9bca6636e62d6d0b1cb)
 
 ### Example Response
-
+<details>
+<summary>JSON Response</summary>
 ```json
 [
   {
@@ -514,6 +520,7 @@ SciGraph is the Springer Nature Linked Data platform that collates information f
   }
 ]
 ```
+</details>
 
 - **API Key Status**
     - API Key is needed but can easily be obtained.
