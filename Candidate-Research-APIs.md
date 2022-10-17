@@ -1,5 +1,3 @@
-# Candidate Research APIs
-
 # Elsevier Article Metadata
 
 - **API Key Status**
