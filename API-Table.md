@@ -1,0 +1,5 @@
+| API                       |Content  |Important Fields | Rate | Pros | Cons | Additonal Notes  |
+|---------------------------|----------|----------------|------|------|------|------------------|
+| Elsevier Article Metadata |scholarly journals, as indexed by [Scopus](https://www.scopus.com/), Elsevier’s citation database.  | 27 Fields, cited by count, affiliations, authors, authkeywords              | 25 in response, 20.000 per week     | Subject categories, citations and detailed author information (best API except Semantic Scholar)      | Display of Scopus data on a website or in any other public forum outside of the output format of the scholarly published work.     ||
+|                           |  |                |      |      |      |
+|                           |  |                |      |      |      |
