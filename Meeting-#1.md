@@ -1,5 +1,11 @@
 # Meeting #1 - 11.10.2022
 
+**📅 Date:** 11.10.2022
+
+**⏰ Time:** 11.00 - 11.40
+
+**📍 Location:** Google Meet
+
 # Agenda
 
 1. Emre and Erdem will summarize the work done so far
