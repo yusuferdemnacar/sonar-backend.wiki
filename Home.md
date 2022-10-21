@@ -1,7 +1,7 @@
 # SONAR Wiki
 
 ## [🌐 Candidate Research APIs](https://github.com/yusuferdemnacar/Social-Network-Analysis-on-Research/wiki/Candidate-Research-APIs)
-### [📋 API Table](https://github.com/yusuferdemnacar/Social-Network-Analysis-on-Research/wiki/API-Table)
+* ### [📋 API Table](https://github.com/yusuferdemnacar/Social-Network-Analysis-on-Research/wiki/API-Table)
 
 ## [🔨 Rough Use Cases](https://github.com/yusuferdemnacar/Social-Network-Analysis-on-Research/wiki/Rough-Use-Cases)
 
