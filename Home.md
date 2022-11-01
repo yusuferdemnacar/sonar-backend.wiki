@@ -1,20 +1,24 @@
-# SONAR Wiki
+# SONAR Project Wiki
 
-## [🌐 Candidate Research APIs](https://github.com/yusuferdemnacar/Social-Network-Analysis-on-Research/wiki/Candidate-Research-APIs)
-* ### [📋 API Table](https://github.com/yusuferdemnacar/Social-Network-Analysis-on-Research/wiki/API-Table)
+## Overview
+???
 
-## [🔨 Rough Use Cases](https://github.com/yusuferdemnacar/Social-Network-Analysis-on-Research/wiki/Rough-Use-Cases)
+## Requirements
+-[🔨 Rough Use Cases](https://github.com/yusuferdemnacar/Social-Network-Analysis-on-Research/wiki/Rough-Use-Cases)
 
-## [📚 Additional Resources](SONAR%20Wiki%20dbec6536c67f40d8a4b4dc2b0ae3467c/Additional%20Resources%20f35174f08ef34479828095b942e81211.md)
+## Implementation
+- APIs
+  -  [🌐 Candidate Research APIs](https://github.com/yusuferdemnacar/Social-Network-Analysis-on-Research/wiki/Candidate-Research-APIs)
+  - [📋 API Table](https://github.com/yusuferdemnacar/Social-Network-Analysis-on-Research/wiki/API-Table)
 
-## [🔎 What are the characteristics of good research?](https://github.com/yusuferdemnacar/Social-Network-Analysis-on-Research/wiki/Characteristics-of-Good-Research)
+- References
+- [📚 Additional Resources](SONAR%20Wiki%20dbec6536c67f40d8a4b4dc2b0ae3467c/Additional%20Resources%20f35174f08ef34479828095b942e81211.md)
+## Research
+-  [🔎 What are the characteristics of good research?](https://github.com/yusuferdemnacar/Social-Network-Analysis-on-Research/wiki/Characteristics-of-Good-Research)
 
 <details>
 <summary><h2>📅 Meeting Notes</h2></summary>
-
 * [01.11.2022 - Weekly Meeting #3](https://github.com/yusuferdemnacar/Social-Network-Analysis-on-Research/wiki/Weekly-Meeting-%231---01.11.2022)
 * [18.10.2022 - Weekly Meeting #2](https://github.com/yusuferdemnacar/Social-Network-Analysis-on-Research/wiki/Weekly-Meeting-%232---18.10.2022)
 * [11.10.2022 - Weekly Meeting #1](https://github.com/yusuferdemnacar/Social-Network-Analysis-on-Research/wiki/Weekly-Meeting-%231---11.10.2022)
-
-
 </details>
