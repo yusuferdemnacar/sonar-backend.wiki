@@ -1,7 +1,8 @@
 # SONAR Project Wiki
 
 ## Overview
-???
+This project is a two semester senior project related to proving researchers context-rich information about research areas. 
+_needs elaboration_
 
 ## Requirements
 -[🔨 Rough Use Cases](https://github.com/yusuferdemnacar/Social-Network-Analysis-on-Research/wiki/Rough-Use-Cases)
