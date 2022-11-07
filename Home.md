@@ -13,9 +13,8 @@ _needs elaboration_
 - APIs
   - [🌐 Candidate Research APIs](https://github.com/yusuferdemnacar/Social-Network-Analysis-on-Research/wiki/Candidate-Research-APIs)
   - [📋 API Table](https://github.com/yusuferdemnacar/Social-Network-Analysis-on-Research/wiki/API-Table)
-
-- References
 - [📚 Additional Resources](SONAR%20Wiki%20dbec6536c67f40d8a4b4dc2b0ae3467c/Additional%20Resources%20f35174f08ef34479828095b942e81211.md)
+
 ## Research
 - [🔎 What are the characteristics of good research?](https://github.com/yusuferdemnacar/Social-Network-Analysis-on-Research/wiki/Characteristics-of-Good-Research)
 
