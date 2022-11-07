@@ -1,4 +1,5 @@
-[sonar_mockups.pdf](https://github.com/yusuferdemnacar/Social-Network-Analysis-on-Research/files/9953839/sonar_mockups.pdf)
+PDF version: [sonar_mockups.pdf](https://github.com/yusuferdemnacar/Social-Network-Analysis-on-Research/files/9953839/sonar_mockups.pdf)
+
 ![sonar_mockups-01](https://user-images.githubusercontent.com/74202008/200371792-83452b6e-c147-4592-b0aa-08776a248867.png)
 ![sonar_mockups-02](https://user-images.githubusercontent.com/74202008/200371821-5fa17430-ea41-456c-aa80-bdde56443cff.png)
 ![sonar_mockups-03](https://user-images.githubusercontent.com/74202008/200371859-d849f1a8-21cf-4dec-9fb9-1d1f1956cb92.png)
