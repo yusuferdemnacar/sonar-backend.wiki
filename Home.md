@@ -19,7 +19,9 @@ _needs elaboration_
 
 <details>
 <summary><h2>📅 Meeting Notes</h2></summary>
+
 * [01.11.2022 - Weekly Meeting #3](https://github.com/yusuferdemnacar/Social-Network-Analysis-on-Research/wiki/Weekly-Meeting-%231---01.11.2022)
 * [18.10.2022 - Weekly Meeting #2](https://github.com/yusuferdemnacar/Social-Network-Analysis-on-Research/wiki/Weekly-Meeting-%232---18.10.2022)
 * [11.10.2022 - Weekly Meeting #1](https://github.com/yusuferdemnacar/Social-Network-Analysis-on-Research/wiki/Weekly-Meeting-%231---11.10.2022)
+
 </details>
