@@ -4,12 +4,12 @@
 This project is a two-semester senior project at the Computer Engineering Department of Bogazici University related to proving researchers with context-rich information about research areas. 
 _needs elaboration_
 
-## Requirements
+## Planning
 - [📓 Requirements](https://github.com/yusuferdemnacar/Social-Network-Analysis-on-Research/wiki/Requirements)
 - [🔨 Rough Use Cases](https://github.com/yusuferdemnacar/Social-Network-Analysis-on-Research/wiki/Rough-Use-Cases)
 - [🃏 Mockups](https://github.com/yusuferdemnacar/Social-Network-Analysis-on-Research/wiki/Mockups)
 
-## Implementation
+## Useful Documents
 - APIs
   - [🌐 Candidate Research APIs](https://github.com/yusuferdemnacar/Social-Network-Analysis-on-Research/wiki/Candidate-Research-APIs)
   - [📋 API Table](https://github.com/yusuferdemnacar/Social-Network-Analysis-on-Research/wiki/API-Table)
@@ -17,7 +17,7 @@ _needs elaboration_
 - References
 - [📚 Additional Resources](SONAR%20Wiki%20dbec6536c67f40d8a4b4dc2b0ae3467c/Additional%20Resources%20f35174f08ef34479828095b942e81211.md)
 ## Research
--  [🔎 What are the characteristics of good research?](https://github.com/yusuferdemnacar/Social-Network-Analysis-on-Research/wiki/Characteristics-of-Good-Research)
+- [🔎 What are the characteristics of good research?](https://github.com/yusuferdemnacar/Social-Network-Analysis-on-Research/wiki/Characteristics-of-Good-Research)
 
 <details>
 <summary><h2>📅 Meeting Notes</h2></summary>
