@@ -6,6 +6,7 @@
 ### 📓 [Requirements](https://github.com/yusuferdemnacar/Social-Network-Analysis-on-Research/wiki/Requirements)
 ### 📏 Planning
    * [Rough Use Cases](https://github.com/yusuferdemnacar/Social-Network-Analysis-on-Research/wiki/Rough-Use-Cases)
+   * [Mockups](https://github.com/yusuferdemnacar/Social-Network-Analysis-on-Research/wiki/Mockups)
 
 ### 📄 Useful Documents
    * [Candidate Research APIs](https://github.com/yusuferdemnacar/Social-Network-Analysis-on-Research/wiki/Candidate-Research-APIs)
