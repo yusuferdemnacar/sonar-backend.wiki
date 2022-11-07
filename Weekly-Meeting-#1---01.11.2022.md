@@ -8,11 +8,11 @@
 
 1. Emre and Erdem will present mockups of use cases (https://www.figma.com/file/oogmHB4ojKt2liIM4rL8D3/Untitled?node-id=0%3A1)
 1. Validation of use cases
-1. 
 1. Looking ahead: Midterm reports
 
 # Discussion
-1.
+1. All of the authors of a paper should be added to the graph.
+Rather than the selected ones.
 1.
 
 # Action Items
