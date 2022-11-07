@@ -5,6 +5,7 @@ This project is a two-semester senior project at the Computer Engineering Depart
 _needs elaboration_
 
 ## Requirements
+- [📓 Requirements](https://github.com/yusuferdemnacar/Social-Network-Analysis-on-Research/wiki/Requirements)
 - [🔨 Rough Use Cases](https://github.com/yusuferdemnacar/Social-Network-Analysis-on-Research/wiki/Rough-Use-Cases)
 
 ## Implementation
