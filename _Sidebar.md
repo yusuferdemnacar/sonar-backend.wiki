@@ -1,6 +1,8 @@
 ### 📅 Meeting Notes
    * [Weekly Meeting #1 - 11.10.2022](https://github.com/yusuferdemnacar/Social-Network-Analysis-on-Research/wiki/Weekly-Meeting-%231---11.10.2022)
    * [Weekly Meeting #2 - 18.10.2022](https://github.com/yusuferdemnacar/Social-Network-Analysis-on-Research/wiki/Weekly-Meeting-%232---18.10.2022)
+   * [Weekly Meeting #3 - 25.10.2022](https://github.com/yusuferdemnacar/Social-Network-Analysis-on-Research/wiki/Weekly-Meeting-%233---25.10.2022)
+   * [Weekly Meeting #4 - 01.11.2022](https://github.com/yusuferdemnacar/Social-Network-Analysis-on-Research/wiki/Weekly-Meeting-%234---01.11.2022)
 
 ### 📏 Planning
    * [Rough Use Cases](https://github.com/yusuferdemnacar/Social-Network-Analysis-on-Research/wiki/Rough-Use-Cases)
