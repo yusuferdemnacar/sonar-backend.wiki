@@ -7,6 +7,7 @@ _needs elaboration_
 ## Requirements
 - [📓 Requirements](https://github.com/yusuferdemnacar/Social-Network-Analysis-on-Research/wiki/Requirements)
 - [🔨 Rough Use Cases](https://github.com/yusuferdemnacar/Social-Network-Analysis-on-Research/wiki/Rough-Use-Cases)
+- [🃏 Mockups](https://github.com/yusuferdemnacar/Social-Network-Analysis-on-Research/wiki/Mockups)
 
 ## Implementation
 - APIs
