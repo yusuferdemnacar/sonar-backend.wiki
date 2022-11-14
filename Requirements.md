@@ -1,5 +1,5 @@
 # Glossary
-- Catalog Base: Catalog is a set of authors, papers, and journal metadata, which the user selects.
+- Catalog Base: Catalog is a user-selected set of authors, papers, and journal metadata. Users create catalogues corresponding to specific research interests, upon which various functionalities (such as network analysis) can be performed.
 - Catalog Extension: Catalog extension is a set of authors, papers, and journals that are not included in a Catalog Base but can be derived from them via options.
 - Catalog: The total of a catalog base and its catalog extension.
 - Search Engine: A view where a User can search authors and papers by a keyword.
