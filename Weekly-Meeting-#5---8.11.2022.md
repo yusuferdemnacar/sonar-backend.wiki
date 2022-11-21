@@ -41,6 +41,7 @@
 
 # Action Items
 |No|Action|Asignee|Deadline|
+|:---:|:---:|:---:|:---:|
 |1|Revising Requirements and adding new requirements|Emre, Yusuf|22/11/2022 11.00|
 |2|Setting up initial Project|Emre, Yusuf|22/11/2022 11.00|
 |3|Exploring Graph Databases|Emre, Yusuf|22/11/2022 11.00|
