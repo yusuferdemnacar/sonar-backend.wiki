@@ -1,6 +1,6 @@
 **📅 Date:** 08.11.2022
 
-**⏰ Time:** 11.00 - ...
+**⏰ Time:** 11.00 - 12.00
 
 **📍 Location:** Uskudarli's Room
 
