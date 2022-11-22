@@ -8,6 +8,9 @@ _needs elaboration_
 - [📓 Requirements](https://github.com/yusuferdemnacar/Social-Network-Analysis-on-Research/wiki/Requirements)
 - [🔨 Rough Use Cases](https://github.com/yusuferdemnacar/Social-Network-Analysis-on-Research/wiki/Rough-Use-Cases)
 - [🃏 Mockups](https://github.com/yusuferdemnacar/Social-Network-Analysis-on-Research/wiki/Mockups)
+- **Sequence Diagrams**
+  - [Search Sequence Diagram](https://github.com/yusuferdemnacar/Social-Network-Analysis-on-Research/wiki/Search-Sequence-Diagram)
+  - [Graph Sequence Diagram](https://github.com/yusuferdemnacar/Social-Network-Analysis-on-Research/wiki/Graph-Sequence-Diagram)
 
 ## Useful Documents
 - APIs
