@@ -44,14 +44,16 @@
                 1. Users shall be able to create a catalog base
                 1. Users shall be able to add papers to a catalog base
                 1. Users shall be able to remove papers from a catalog base
-                1. Users shall be able to save a catalog for later use
-                1. Users shall be able to delete a catalog
+                1. Registered users shall be able to save a catalog base for later use
+                1. Registered users shall be able to delete a catalog base
             1. Catalog Extension
                 1. Users shall be able to add all papers written by the authors in a catalog base to its catalog extension
                 1. Users shall be able to add all papers that cited the papers in a catalog base to its catalog extension
                 1. Users shall be able to add all papers that are cited by the papers in a catalog base to its catalog extension
                 1. Users shall be able to remove papers from a catalog extension
                 1. Users shall be able to move papers from a catalog extension to its catalog base
+                1. Registered users shall be able to save a catalog extension for later use
+                1. Registered users shall be able to delete a catalog extension
         1. Using Graphs
             1. Users shall be able to build a graph of a catalog
             1. Users shall be able to view a graph
