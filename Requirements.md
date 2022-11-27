@@ -1,5 +1,5 @@
 # Glossary
-- Catalog Base: Catalog is a user-selected set of authors, papers, and journal metadata. Users create catalogues corresponding to specific research interests, upon which various functionalities (such as network analysis) can be performed.
+- Catalog Base: Catalog is a user-selected set of authors, papers, and journal metadata. Users create catalogs corresponding to specific research interests, upon which various functionalities (such as network analysis) can be performed.
 - Catalog Extension: Catalog extension is a set of authors, papers, and journals that are not included in a Catalog Base but can be derived from them via options.
 - Catalog: The total of a catalog base and its catalog extension.
 - Search Engine: A view where a User can search authors and papers by a keyword.
@@ -60,6 +60,16 @@
             1. Users shall be able to filter the type of nodes visible
             1. Users shall be able to filter the type of edges visible
         1. Analyzing Graphs
-            graph measures will be added
+            1. Users shall be able to calculate graph measures of the graph
+            1. Users shall be able to calculate graph measures of a particular node in the graph
     1. System Requirements
+        1. The system shall delete the graph from the graph database after the analysis session is over 
 1. Non-Functional Requirements
+    1. Availability
+        1. The application shall be available as a website browsable by a web browser
+        1. The application shall be dockerized
+        1. The application shall be deployable to a configurable server
+        1. The application shall support the English characters
+    1. Reliability
+        1. The application shall always run if not intentionally shut down
+        1. The application shall be scalable if needed
