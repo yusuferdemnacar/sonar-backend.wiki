@@ -10,10 +10,13 @@
 1. Development practices
 
 # Discussion
+
 1. Meeting with Halit
     1. He will tell us about neuroboun project
 
 # Action Items
 |No|Action|Asignee|Deadline|
 |:---:|:---:|:---:|:---:|
-|1||||
+|1|Catalog Base Endpoints|||
+|2|Remote Database Connection|||
+|3|Neo4j Setup|||
