@@ -8,7 +8,7 @@
 
 1. Showing Initial Catalog Base and Extension Functionalities with Authorization
 1. Neo4j Database 
-1.Multiple Catalog Extension
+1. Multiple Catalog Extension
 1. Neo4j connection and simple queries with betweenness cent. and eigenvalue centrality
 1. Our questions about some implementation details
 1. Feedback from advisors
