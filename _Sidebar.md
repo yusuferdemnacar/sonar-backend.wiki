@@ -6,7 +6,7 @@
    * [Weekly Meeting #5 - 08.11.2022](https://github.com/yusuferdemnacar/Social-Network-Analysis-on-Research/wiki/Weekly-Meeting-%235---8.11.2022)
    * [Weekly Meeting #6 - 22.11.2022](https://github.com/yusuferdemnacar/Social-Network-Analysis-on-Research/wiki/Weekly-Meeting-%236---22.11.2022)
    * [Weekly Meeting #7 - 29.11.2022](https://github.com/yusuferdemnacar/Social-Network-Analysis-on-Research/wiki/Weekly-Meeting-%236---29.11.2022)
-   * [Weekly Meeting #8 - 06.12.2022](https://github.com/yusuferdemnacar/Social-Network-Analysis-on-Research/wiki/Weekly-Meeting-%236---06.12.2022)
+   * [Weekly Meeting #8 - 06.12.2022](https://github.com/yusuferdemnacar/Social-Network-Analysis-on-Research/wiki/Weekly-Meeting-%238---06.12.2022)
    * [Weekly Meeting #9 - 13.12.2022](https://github.com/yusuferdemnacar/Social-Network-Analysis-on-Research/wiki/Weekly-Meeting-%236---13.12.2022)
 ### 📏 Planning
    * [Rough Use Cases](https://github.com/yusuferdemnacar/Social-Network-Analysis-on-Research/wiki/Rough-Use-Cases)
