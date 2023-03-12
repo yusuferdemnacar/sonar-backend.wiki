@@ -1,6 +1,6 @@
 **📅 Date:** 02.03.2023
 
-**⏰ Time:** 11.00 - ...
+**⏰ Time:** 11.00 - 13.00
 
 **📍 Location:** Yilmaz's Room
 
