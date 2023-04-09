@@ -11,7 +11,7 @@
 - Inbound Citation Count: The number of papers that cited a paper.
 - Outbound Citation Count: The number of papers that a paper cited.
 - Author Citation Count: The total number of citations that an author's papers have.
-- Graph: Graph is a data structure where the nodes are either paper nodes or author nodes, and the edges are either citation edges or authorship edges.
+- Graph: A graph is a data structure where the nodes are either paper or author nodes, and the edges are either citation or authorship edges.
 - Analyze Engine: A tool that derives specific statistics and information from the Graph.
 # Requirements
 1. Functional Requirements
@@ -31,14 +31,6 @@
                 1. Users shall be able to sort the paper search results by publishing date
                 1. Users shall be able to sort the paper search results by inbound citation count
                 1. Users shall be able to sort the paper search results by outbound citation count
-            1. Author Search
-                1. Users shall be able to search authors with a keyword
-                1. Users shall be able to filter authors by paper count
-                1. Users shall be able to filter authors by h-index
-                1. Users shall be able to filter authors by author citation count
-                1. Users shall be able to sort the authors by paper count
-                1. Users shall be able to sort the authors by h-index
-                1. Users shall be able to sort the authors by author citation count
         1. Managing Catalogs
             1. Catalog Base
                 1. Users shall be able to create a catalog base
@@ -52,8 +44,8 @@
                 1. Users shall be able to add all papers that are cited by the papers in a catalog base to its catalog extension
                 1. Users shall be able to remove papers from a catalog extension
                 1. Users shall be able to move papers from a catalog extension to its catalog base
-                1. Registered users shall be able to save a catalog extension for later use
-                1. Registered users shall be able to delete a catalog extension
+                1. Users shall be able to save a catalog extension for later use
+                1. Users shall be able to delete a catalog extension
         1. Using Graphs
             1. Users shall be able to build a graph of a catalog
             1. Users shall be able to view a graph
